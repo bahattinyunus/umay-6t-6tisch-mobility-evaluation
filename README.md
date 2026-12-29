@@ -1,8 +1,5 @@
 # 6TiSCH Hareketlilik Değerlendirme Projesi (Detaylı Teknik Dokümantasyon)
 
-> *“İnsan bu dünyaya ilim ve dua vasıtasıyla tekemmül etmek için gelmiştir.”*  
-> — **Bediüzzaman Said Nursî**
-
 Bu proje, **Nesnelerin İnterneti (IoT)** alanında, özellikle **6TiSCH** (IPv6 over the TSCH mode of IEEE 802.15.4e) protokol yığınının hareketli (mobil) ağlardaki performansını değerlendirmek için oluşturulmuş kapsamlı bir simülasyon ortamıdır.
 
 Bu doküman, projeyi tüm teknik detaylarıyla, kod analiziyle ve mimari yapısıyla bir ders kitabı niteliğinde anlatmak için hazırlanmıştır.
